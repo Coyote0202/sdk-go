@@ -45,7 +45,7 @@ func validateParameters(params tokenprices.PricesParameters) error {
 	return nil
 }
 
-// Make a helpers class
+// TODO Make a helpers class
 func contains(slice []tokenprices.CurrencyType, item tokenprices.CurrencyType) bool {
 	for _, a := range slice {
 		if a == item {
