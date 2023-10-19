@@ -3,7 +3,6 @@ package client
 import (
 	"fmt"
 	"os"
-	"strings"
 	"testing"
 
 	"dev-portal-sdk-go/client/swap"
@@ -26,7 +25,7 @@ func TestApproveTransactionIntegration(t *testing.T) {
 				Amount:       nil,
 			},
 			expectedOutput: swap.ApproveCallDataResponse{
-				To: strings.ToLower(tokens.EthereumUsdc),
+				To: tokens.EthereumUsdc,
 			},
 		},
 	}
